@@ -1,13 +1,27 @@
 {
- "updated": "12/19",
+ "updated": "12/20",
  "MATCHES": [
   {
    "d": "12/20（日）",
    "place": "オリバー",
    "kind": "トレーニングマッチ",
    "opp": "ツエーゲン金沢",
-   "time": "9:00〜11:00",
-   "plan": true
+   "video": {
+    "1": "https://youtu.be/JJh76WGQDio",
+    "2": "https://youtu.be/SvwdYKq2F0M"
+   },
+   "games": [
+    [
+     "ツエーゲン金沢",
+     1,
+     4
+    ],
+    [
+     "ツエーゲン金沢",
+     1,
+     1
+    ]
+   ]
   },
   {
    "d": "12/19（土）",
