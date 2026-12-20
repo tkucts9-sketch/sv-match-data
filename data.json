@@ -8,7 +8,8 @@
    "opp": "ツエーゲン金沢",
    "video": {
     "1": "https://youtu.be/JJh76WGQDio",
-    "2": "https://youtu.be/SvwdYKq2F0M"
+    "2": "https://youtu.be/SvwdYKq2F0M",
+    "3": "https://youtu.be/0OPAs7dZ_hI"
    },
    "games": [
     [
@@ -20,6 +21,11 @@
      "ツエーゲン金沢",
      1,
      1
+    ],
+    [
+     "ツエーゲン金沢",
+     1,
+     0
     ]
    ]
   },
